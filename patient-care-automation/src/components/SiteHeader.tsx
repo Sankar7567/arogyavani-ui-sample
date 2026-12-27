@@ -9,11 +9,21 @@ interface SiteHeaderProps {
     | "central"
     | "hospital"
     | "keypad"
-    | "sanjeevani";
+    | "sanjeevani"
+    | "india"
+    | "outbreak"
+    | "ai-doctor"
+    | "schemes"
+    | "sync";
 }
 
 const NAV_ITEMS = [
   { key: "home", href: "/", label: "Overview" },
+  { key: "india", href: "/india", label: "India" },
+  { key: "outbreak", href: "/outbreak", label: "Disease Radar" },
+  { key: "ai-doctor", href: "/ai-doctor", label: "AI Doctor" },
+  { key: "schemes", href: "/schemes", label: "Health Schemes" },
+  { key: "sync", href: "/sync", label: "Platform Sync" },
   { key: "demos", href: "/demos", label: "Calls Demo" },
   { key: "live-call", href: "/live-call", label: "Live Call" },
   { key: "central", href: "/central", label: "Operations" },
